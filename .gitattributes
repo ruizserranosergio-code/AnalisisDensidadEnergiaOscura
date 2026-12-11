@@ -1,0 +1,2 @@
+data/raw/desi_dr1_lss_v1.5/*.fits filter=lfs diff=lfs merge=lfs -text
+data/processed/df_dr1_bgs_lrg.csv filter=lfs diff=lfs merge=lfs -text
